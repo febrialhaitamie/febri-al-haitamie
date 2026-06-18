@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hadis Tematik - Nilai-Nilai Akhlak Sosial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background-color: #34495e;
+            color: white;
+            padding: 10px 15px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .dropbtn:hover {
+            background-color: #1abc9c;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 250px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+            margin-top: 5px;
+            right: 0; /* Menjaga dropdown agar tidak keluar layar jika di sebelah kanan */
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 14px;
+            border-bottom: 1px solid #eee;
+        }
+        .dropdown-content a:last-child {
+            border-bottom: none;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+            color: #1abc9c;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .nav-direct {
+            background-color: #34495e;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            font-size: 14px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .nav-direct:hover {
+            background-color: #1abc9c;
+        }
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            border: none;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">E-Book Hadis Tematik</div>
+        <nav>
+            <a href="cover.html" target="konten-frame" class="nav-direct">Home / Cover</a>
+            
+            <div class="dropdown">
+                <button class="dropbtn">Materi E-Book ▼</button>
+                <div class="dropdown-content">
+                    <a href="kata_pengantar.html" target="konten-frame">Kata Pengantar</a>
+                    <a href="bab1_konsep.html" target="konten-frame">BAB I - Konsep Akhlak Sosial</a>
+                    <a href="bab1_indikator.html" target="konten-frame">BAB I - Indikator Keimanan</a>
+                    <a href="bab1_prinsip.html" target="konten-frame">BAB I - Prinsip Relasi Sosial</a>
+                    <a href="bab2_personal.html" target="konten-frame">BAB II - Akhlak Personal Fondasi</a>
+                    <a href="bab2_relasi.html" target="konten-frame">BAB II - Relasi Antarindividu</a>
+                    <a href="bab2_struktur.html" target="konten-frame">BAB II - Keluarga & Masyarakat</a>
+                    <a href="bab3_kemanfaatan.html" target="konten-frame">BAB III - Kemanfaatan Publik</a>
+                    <a href="bab3_tantangan.html" target="konten-frame">BAB III - Tantangan Modern</a>
+                    <a href="bab3_ekologis.html" target="konten-frame">BAB III - Kemanusiaan Ekologis</a>
+                    <a href="daftar_pustaka.html" target="konten-frame">Daftar Pustaka</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Review Website ▼</button>
+                <div class="dropdown-content">
+                    <a href="review1.pdf" target="konten-frame">Review Website 1 (PDF)</a>
+                    <a href="review2.pdf" target="konten-frame">Review Website 2 (PDF)</a>
+                    <a href="review3.pdf" target="konten-frame">Review Website 3 (PDF)</a>
+                    <a href="review4.pdf" target="konten-frame">Review Website 4 (PDF)</a>
+                    <a href="review5.pdf" target="konten-frame">Review Website 5 (PDF)</a>
+                </div>
+            </div>
+
+            <a href="profil.html" target="konten-frame" class="nav-direct">Profil Penulis</a>
+        </nav>
+    </header>
+
+    <div class="iframe-container">
+        <iframe src="cover.html" name="konten-frame"></iframe>
+    </div>
+
+</body>
+</html>
